@@ -25,6 +25,8 @@ All notable changes to this project. The format follows [Keep a Changelog](https
 - Migrated to `mcp` 2.x (`mcp>=2.3`, `MCPServer`). Tools no longer take a `Context` argument.
 - Logging goes to stderr, leaving stdout for the MCP protocol stream.
 - `vlc_control fullscreen` now toggles full screen instead of always turning it on.
+- Requires Python 3.11 or later. Python 3.10 is end-of-life, and fixed releases of `filelock` (a dev dependency, via pre-commit) need 3.11.
+- `certifi` 2026.11.20 and `filelock` 4.3.2, clearing the Trivy findings in `uv.lock`.
 
 ### Fixed
 

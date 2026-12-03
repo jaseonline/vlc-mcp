@@ -2,7 +2,7 @@
 ![vlc-mcp](https://socialify.git.ci/jaseonline/vlc-mcp/image?description=1&font=Raleway&forks=1&issues=1&language=1&name=1&owner=1&pattern=Solid&pulls=1&stargazers=1&theme=Dark)
 
 [![Super-Linter](https://github.com/jaseonline/vlc-mcp/actions/workflows/super-linter.yml/badge.svg)](https://github.com/jaseonline/vlc-mcp/actions/workflows/super-linter.yml)
-![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 
 vlc-mcp is a Model Context Protocol (MCP) server that lets an AI assistant such as Claude find, play and control videos in VLC. It talks to VLC's built-in HTTP interface and runs locally over stdio.
@@ -25,7 +25,7 @@ _Last updated: 2026-12-03_
 | --- | --- |
 | [VLC](https://www.videolan.org/vlc/) with the web (HTTP) interface on | Every tool sends its commands through it |
 | [uv](https://docs.astral.sh/uv/) | Installs and runs the server |
-| Python 3.10+ | Runtime (uv python install 3.12) |
+| Python 3.11+ | Runtime (uv python install 3.12) |
 | [MediaInfo](https://mediaarea.net/en/MediaInfo) CLI on `PATH` | `show_video` reads it to find the embedded subtitle tracks |
 
 ### Turn on VLC's HTTP interface

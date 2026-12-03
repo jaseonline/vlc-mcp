@@ -3,7 +3,7 @@ name = "vlc-mcp"
 dynamic = ["version"]
 description = "An MCP (Model Context Protocol) Server to play and control movies using VLC."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     {name = "JaseOnline", email = "JaseOnline@matilda.network"}
 ]
@@ -13,7 +13,7 @@ classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
 ]
 dependencies = [
     "mcp>=2.3",
