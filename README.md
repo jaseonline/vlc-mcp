@@ -106,7 +106,7 @@ claude mcp add vlc `
 Once the server is connected, ask for what you want in plain language. For example:
 
 > "What films have I got?"
-> "Play *Arrival* with English subtitles."
+> "Play _Arrival_ with English subtitles."
 > "Skip back 30 seconds and turn it down to 60%."
 > "The audio's out of sync. Delay it by half a second."
 > "Queue the next three episodes and turn on shuffle."
