@@ -30,6 +30,7 @@ All notable changes to this project. The format follows [Keep a Changelog](https
 
 ### Fixed
 
+- CI: the Claude workflows now declare no default permissions and do not keep checkout credentials where they don't push, which fixes the failing lint.
 - The weekly R2 backup calls the shared workflow in `repo-template`, which fixes the secret names and uploads to the EU bucket `github-repo-backups`.
 - The built package now contains the code. Setuptools now looks in `src/`; before, wheels held only metadata.
 - `show_video` no longer blocks the server's event loop while it waits for playback to start (`asyncio.sleep` replaces `time.sleep`).

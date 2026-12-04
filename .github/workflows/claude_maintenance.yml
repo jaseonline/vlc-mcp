@@ -4,6 +4,8 @@ on:
     - cron: "0 0 * * 0" # Every Sunday at midnight
   workflow_dispatch: # Manual trigger option
 
+permissions: {}
+
 jobs:
   maintenance:
     runs-on: ubuntu-24.04
@@ -16,6 +18,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c
         with:
