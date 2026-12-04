@@ -30,6 +30,7 @@ All notable changes to this project. The format follows [Keep a Changelog](https
 
 ### Fixed
 
+- The weekly R2 backup calls the shared workflow in `repo-template`, which fixes the secret names and uploads to the EU bucket `github-repo-backups`.
 - The built package now contains the code. Setuptools now looks in `src/`; before, wheels held only metadata.
 - `show_video` no longer blocks the server's event loop while it waits for playback to start (`asyncio.sleep` replaces `time.sleep`).
 - Non-ASCII file and track names are decoded as UTF-8 rather than ISO-8859-1.
